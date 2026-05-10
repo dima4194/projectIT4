@@ -1,0 +1,117 @@
+.top_band {
+  background-color: var(--clr-bg-deep);
+}
+
+.consult_flow {
+  padding: 100px 0;
+  color: var(--clr-txt-white);
+  background-color: var(--clr-bg-deep);
+}
+
+/* --- Steps List --- */
+
+.consult_steps {
+  display: flex;
+  flex-direction: column;
+  margin-top: 36px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.consult_step {
+  display: flex;
+  align-items: center;
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.consult_step_number {
+  flex: 0 0 50%;
+  line-height: 0.8;
+}
+
+.consult_step_copy {
+  display: flex;
+  flex: 0 0 50%;
+  flex-direction: column;
+  gap: 56px;
+}
+
+/* --- Call to Action --- */
+
+.consult_cta {
+  padding: 120px 0 220px;
+  color: var(--clr-txt-white);
+  background-color: var(--clr-bg-deep);
+}
+
+.consult_cta_inner {
+  display: flex;
+  align-items: center;
+}
+
+.consult_cta_inner h2 {
+  flex: 0 0 50%;
+}
+
+.consult_button {
+  padding: 16px 32px;
+  color: var(--clr-bg-deep);
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 100px;
+  transition: opacity 0.3s;
+}
+
+.consult_button:hover {
+  opacity: 0.9;
+}
+
+/* --- Responsive Layout --- */
+
+@media (max-width: 1279px) {
+  .consult_step {
+    padding: 60px 0;
+  }
+
+  .consult_cta {
+    padding: 0 0 100px;
+  }
+
+  .consult_cta_inner {
+    justify-content: space-between;
+  }
+
+  .consult_cta_inner h2 {
+    flex: auto;
+  }
+}
+
+@media (max-width: 799px) {
+  .consult_flow {
+    padding: 64px 0;
+  }
+
+  .consult_step {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 48px 0;
+    gap: 40px;
+  }
+
+  .consult_step_number,
+  .consult_step_copy {
+    flex: none;
+  }
+
+  .consult_cta {
+    padding: 0 0 64px;
+  }
+
+  .consult_cta_inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 56px;
+  }
+}

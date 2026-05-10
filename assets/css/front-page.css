@@ -1,0 +1,215 @@
+/* --- Intro Section --- */
+
+.welcome_section {
+  height: auto;
+  background-color: var(--clr-bg-light);
+  color: var(--clr-txt-black);
+}
+
+.welcome_section > div {
+  max-width: 942px;
+  padding: 135px 0 178px;
+}
+
+.welcome_section h2 {
+  margin-bottom: 60px;
+}
+
+.welcome_copy_grid {
+  display: flex;
+  gap: 48px;
+  margin-bottom: 50px;
+}
+
+.welcome_copy_grid p {
+  flex: 1;
+}
+
+.welcome_section button {
+  color: var(--clr-txt-white);
+  background-color: var(--clr-brand);
+  border-radius: 500px;
+}
+
+/* --- Banner Visuals --- */
+
+.image_band_primary {
+  width: 100%;
+  height: 625px;
+}
+
+.image_band_primary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image_band_secondary {
+  width: 100%;
+  height: 625px;
+}
+
+.image_band_secondary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Services Overview --- */
+
+.practice_summary {
+  padding: 90px 0 125px;
+  background-color: var(--clr-bg-green);
+  color: var(--clr-txt-white);
+}
+
+.practice_summary .layout_inner {
+  display: flex;
+  justify-content: flex-end;
+  gap: 74px;
+}
+
+.practice_summary ul {
+  margin-bottom: 64px;
+}
+
+.practice_summary ul a {
+  color: var(--clr-bg-light);
+  opacity: .5;
+}
+
+.practice_summary ul a:hover {
+  opacity: 1;
+}
+
+.practice_summary .pill_action {
+  display: block;
+  width: fit-content;
+  padding: 18px 24px;
+  color: var(--clr-txt-black);
+  background-color: var(--clr-bg-light);
+  border-radius: 500px;
+}
+
+/* --- Testimonials Area --- */
+
+.client_reviews {
+  padding: 100px 0;
+  background-color: var(--clr-txt-white);
+}
+
+.client_reviews_inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.reviews_carousel {
+  padding: 32px 50px;
+  background-color: #f6f6f6;
+}
+
+.review_byline {
+  margin-bottom: 80px;
+}
+
+.text_center {
+  text-align: center;
+}
+
+.intro_note {
+  margin-top: 32px;
+  margin-bottom: 56px;
+}
+
+.closing_prompt {
+  margin-top: 48px;
+  margin-bottom: 32px;
+}
+
+.centered_actions {
+  display: flex;
+  justify-content: center;
+}
+
+.carousel_controls img {
+  width: 24px;
+  height: 24px;
+}
+
+.client_reviews button.pill_action {
+  color: var(--clr-txt-white);
+  background-color: var(--clr-brand);
+  border-radius: 500px;
+}
+
+/* --- Responsive Layout --- */
+
+@media (max-width: 1279px) {
+  .client_reviews {
+    padding: 120px 0;
+  }
+
+  .reviews_carousel {
+    max-width: 640px;
+  }
+
+  .image_band_primary,
+  .image_band_secondary {
+    height: 480px;
+  }
+
+  .practice_summary > div {
+    flex-direction: column;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 799px) {
+  .client_reviews {
+    padding: 64px 0 80px;
+  }
+
+  .intro_note {
+    margin-bottom: 36px;
+  }
+
+  .review_byline {
+    margin-bottom: 40px;
+  }
+
+  .closing_prompt {
+    margin-top: 32px;
+    margin-bottom: 48px;
+  }
+
+  .welcome_section > div {
+    padding: 48px 0 80px;
+  }
+
+  .welcome_section h2 {
+    margin-bottom: 40px;
+  }
+
+  .welcome_copy_grid {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .image_band_primary,
+  .image_band_secondary {
+    height: 280px;
+  }
+
+  .practice_summary {
+    padding: 64px 0;
+  }
+
+  .practice_summary .layout_inner {
+    gap: 24px;
+  }
+
+  .practice_summary ul {
+    margin-bottom: 24px;
+  }
+}
